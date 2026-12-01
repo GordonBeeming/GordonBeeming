@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Gordon Beeming [SSW]&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 248, Total Commits  (last year) : 1576, Total PRs: 1225, Total Issues: 484, Contributed to (last year): 12</desc>
+        <desc id="descId">Total Stars Earned: 248, Total Commits  (last year) : 1588, Total PRs: 1236, Total Issues: 484, Contributed to (last year): 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 16.49051833116488;
+        stroke-dashoffset: 16.473169632557017;
       }
     }
   
